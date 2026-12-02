@@ -85,7 +85,7 @@ def run_real() -> dict:
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "is_synthetic": False,
         "data_source": "MTS-Dialog, real doctor-patient consultation transcripts; "
-                       "see data/MANIFEST.json for hashes and retrieval times",
+                       "no file-level hashes are recorded for this dataset; the provenance block below gives the corpus and the counts",
         "validity_reported": False,
         "validity_withheld_because": prov["validity_withheld_because"],
         "provenance": {k: v for k, v in prov.items() if k != "files"},

@@ -253,7 +253,7 @@ def run_real() -> dict:
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "is_synthetic": False,
         "data_source": "PhysioNet MIMIC-IV clinical database demo (open access); "
-                       "see data/MANIFEST.json for file hashes and retrieval times",
+                       "file-level hashes are recorded by project 2, which builds this cohort",
         "cohort_is_a_demonstration_not_a_study": True,
         "sample_size_caveat":
             "about 100 ICU stays. The direction of the leakage effect is "

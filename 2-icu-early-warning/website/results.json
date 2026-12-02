@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-09-06T23:55:09+00:00",
  "is_synthetic": false,
- "data_source": "PhysioNet MIMIC-IV clinical database demo (open access); see data/MANIFEST.json for file hashes and retrieval times",
+ "data_source": "PhysioNet MIMIC-IV clinical database demo (open access); per-file hashes, sizes and retrieval times are in the provenance block below",
  "cohort_is_a_demonstration_not_a_study": true,
  "sample_size_caveat": "about 100 ICU stays. Enough to show the pipeline parses real charting, resamples irregular observations onto a regular grid without looking forward, and produces calibrated risk. Not enough to estimate discrimination for clinical use.",
  "provenance": {

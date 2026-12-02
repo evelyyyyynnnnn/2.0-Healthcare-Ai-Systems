@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-09-06T23:56:50+00:00",
  "is_synthetic": false,
- "data_source": "PhysioNet BIDMC PPG and Respiration Dataset (open access); see data/MANIFEST.json for file hashes and retrieval times",
+ "data_source": "PhysioNet BIDMC PPG and Respiration Dataset (open access); per-record hashes, URLs and retrieval times are in the provenance block below",
  "provenance": {
   "database": "PhysioNet BIDMC PPG and Respiration Dataset (open access)",
   "channel": "pleth",

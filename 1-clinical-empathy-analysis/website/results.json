@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-09-06T23:54:23+00:00",
  "is_synthetic": false,
- "data_source": "MTS-Dialog, real doctor-patient consultation transcripts; see data/MANIFEST.json for hashes and retrieval times",
+ "data_source": "MTS-Dialog, real doctor-patient consultation transcripts; no file-level hashes are recorded for this dataset; the provenance block below gives the corpus and the counts",
  "validity_reported": false,
  "validity_withheld_because": "MTS-Dialog is annotated for clinical note sections, not for communication quality. Correlation with clinician-assigned empathy ratings cannot be computed because no such ratings exist for these conversations.",
  "provenance": {

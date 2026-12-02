@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-09-06T23:57:16+00:00",
   "is_synthetic": false,
-  "data_source": "PhysioNet MIMIC-IV clinical database demo (open access); see data/MANIFEST.json for file hashes and retrieval times",
+  "data_source": "PhysioNet MIMIC-IV clinical database demo (open access); file-level hashes are recorded by project 2, which builds this cohort",
   "cohort_is_a_demonstration_not_a_study": true,
   "sample_size_caveat": "about 100 ICU stays. The direction of the leakage effect is meaningful; its magnitude, from a cohort this small, is not a population estimate.",
   "package": {

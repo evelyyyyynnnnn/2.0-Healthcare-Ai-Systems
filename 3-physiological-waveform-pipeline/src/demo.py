@@ -141,7 +141,7 @@ def run_real() -> dict:
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "is_synthetic": False,
         "data_source": "PhysioNet BIDMC PPG and Respiration Dataset (open access); "
-                       "see data/MANIFEST.json for file hashes and retrieval times",
+                       "per-record hashes, URLs and retrieval times are in the provenance block below",
         "provenance": prov,
         "channel_limits": {"units": limits.units, "lo": limits.lo,
                            "hi": limits.hi,
