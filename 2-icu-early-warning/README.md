@@ -17,8 +17,16 @@ alarm a ward actually uses.
 
 **The finding is calibration, not discrimination.** The ward-style alarm is badly miscalibrated — expected calibration error **0.276** on hypoxemia and **0.416** on hypotension — while a plain logistic model reaches **0.030** and **0.045**. At matched sensitivity that difference is worth **77.2 → 62.3** false alerts per 100 observations on hypoxemia and **31.8 → 22.9** on hypotension.
 
+The results file also records one designated comparison, in its
+`false_alert_reduction` block: on hypotension, gradient boosting with isotonic
+calibration (AUROC **0.783**) against the single-threshold alarm gives
+**1,684 → 1,358** false alerts — **19.36%** fewer — at the matched sensitivity
+of 80%. The 31.8 → 22.9 figure above is the logistic model, from the same run.
+
 Gradient boosting does **not** beat logistic regression here, and that is
-reported rather than hidden. about 100 ICU stays. Enough to show the pipeline
+reported rather than hidden.
+
+**Limits.** About 100 ICU stays (134 built). Enough to show the pipeline
 parses real charting, resamples irregular observations onto a regular grid
 without looking forward, and produces calibrated risk. Not enough to estimate
 discrimination for clinical use.
@@ -48,6 +56,7 @@ docs/
 requirements.txt
 results/
   |-- README.md
+  |-- latest-real.json
   |-- latest.json
 src/
   |-- .gitkeep
@@ -71,8 +80,10 @@ website/
 
 - `src/` &mdash; the implementation.
 - `tests/` &mdash; pytest suite. These guard behaviour, not just imports.
-- `results/latest.json` &mdash; the output of the last demo run. Every figure quoted
-  anywhere in this project traces back to this file.
+- `results/latest-real.json` &mdash; the measured run on MIMIC-IV demo data. Every figure
+  quoted anywhere in this project traces back to this file and `results/README.md`.
+- `results/latest.json` &mdash; a run on the labelled synthetic sample cohort, kept for tests;
+  never cited.
 - `website/` &mdash; a self-contained static site, deployable to Vercel by copying the
   folder into its own repository. See `website/README.md`.
 
@@ -92,8 +103,8 @@ numbers on the page by hand.
 
 ## Honesty note
 
-Everything in this project runs on clearly-labelled synthetic or authored data.
-Swap in the real source and the same pipeline reports real numbers &mdash; that is
-what the structure is for. Until that happens, nothing here should be cited as a
-measured result, and the site's closing section states explicitly what the project
-does not establish.
+The reportable run uses real ICU charting from the PhysioNet MIMIC-IV open-access
+demo (`is_synthetic: false` in `results/latest-real.json`). The synthetic sample
+cohort in `data/sample/` exists only for tests and is never the source of a cited
+figure. A lower false-alert rate at matched sensitivity is a property of the model
+on this small demo cohort, not evidence of a clinical outcome.
