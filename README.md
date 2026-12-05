@@ -46,6 +46,10 @@ expected calibration error of **0.276** on hypoxemia and
 **0.030** and **0.045**. At matched sensitivity that is worth
 **77.2 → 62.3** and **31.8 → 22.9** false alerts per 100 observations.
 Gradient boosting does not beat logistic regression here, and that is reported.
+The comparison recorded in the results file's `false_alert_reduction` block —
+gradient boosting + isotonic against the single-threshold alarm, hypotension —
+is **1,684 → 1,358** false alerts (**19.36%** fewer) at AUROC **0.783**.
+Both comparisons come from the same run and the same file.
 
 ### 2. PyHealth / RHealth Extension — [`4-pyhealth-rhealth-extension/`](4-pyhealth-rhealth-extension/)
 
@@ -58,8 +62,8 @@ and model, a random row-level split reports **AUROC 0.9058**; a subject-grouped
 split reports **0.4989** — chance. That is **81.57%** inflation, from
 97 subjects and 22,512 rows.
 
-The package is **not** published to PyPI. It has no downloads and no users, and
-neither is claimed.
+`icuflow` 0.1.0 is on PyPI (tag `icuflow-v0.1.0`). No download or user
+count is claimed.
 
 ### 3. Physiological Waveform Pipeline — [`3-physiological-waveform-pipeline/`](3-physiological-waveform-pipeline/)
 
