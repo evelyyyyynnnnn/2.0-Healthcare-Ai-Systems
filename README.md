@@ -131,3 +131,4 @@ by projects that need a patent grant to incorporate them.
 
 Third-party data and vendored code kept under `*/data/` and
 `historical-archive/` carry their own terms and are labelled where they appear.
+default
